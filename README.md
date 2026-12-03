@@ -56,7 +56,21 @@ The OpenWeatherMap API was tested using Postman and successfully returned a 200 
 
 ## Screenshots
 
-Add application and Postman screenshots here.
+### 1. Toronto Weather
+![Toronto Weather](screenshots/toronto.png)
+
+### 2. London Weather
+![London Weather](screenshots/london.png)
+
+### 3. Mumbai Weather
+![Mumbai Weather](screenshots/mumbai.png)
+
+### 4. Invalid City - Error Handling
+![Error Handling](screenshots/error.png)
+
+### 5. Postman API Testing - 200 OK
+![Postman API Testing](screenshots/postman.png)
+
 
 ## GitHub Repository
 
