@@ -75,3 +75,11 @@ The OpenWeatherMap API was tested using Postman and successfully returned a 200 
 ## GitHub Repository
 
 https://github.com/disha2117/101410018_comp3123_labtest2
+
+
+## Live Deployment
+
+The Weather App is successfully deployed on Vercel.
+
+[View Live Weather App](https://101410018-comp3123-labtest2.vercel.app/)
+
